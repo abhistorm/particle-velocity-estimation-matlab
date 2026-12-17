@@ -1,0 +1,9 @@
+{
+  "data": "SYNTHETIC - generated for pipeline demonstration, not laboratory measurements",
+  "kalman_rmse_m_s": 0.6119,
+  "raw_rmse_m_s": 0.7042,
+  "terminal_velocity_10um_m_s": 0.003826194594594596,
+  "terminal_velocity_50um_m_s": 0.0956548648648649,
+  "relaxation_time_50um_s": 0.009759759759759762,
+  "time_of_flight_example_m_s": 20.0
+}
