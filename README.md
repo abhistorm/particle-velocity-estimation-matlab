@@ -76,3 +76,18 @@ python -m pytest tests -q
 
 Abhinav Gupta — M.Tech Data Science and AI, IIT Patna; research internships at
 IIT Mandi and IIT Ropar.
+
+## Figures
+
+![Kalman filtering](results/kalman_velocity_meter.png)
+![Terminal velocity](results/terminal_velocity.png)
+![Drag deceleration](results/drag_deceleration.png)
+![Synthetic PIV frames](results/synthetic_piv_frames.png)
+
+## Documents and data
+
+- `docs/Particle_Velocity_Estimation_Report.pdf` — full project report
+- `docs/Particle_Velocity_Estimation_Presentation.pptx` — presentation slides
+- `data/synthetic_velocity_meter_readings.csv` — synthetic validation readings
+- `data/synthetic_particle_sizes.csv` — synthetic particle size table
+- `index.html` — demo page, live at https://abhistorm.github.io/particle-velocity-estimation-matlab/
